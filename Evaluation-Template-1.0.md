@@ -27,10 +27,10 @@ Evaluation criterias
 
 # Testing (Quality, Ease of Use)
 
-| Item                      | Quality Score | Ease of Use Score |
-|---------------------------|---------------|-------------------|
-| creating thorough test cases |             |                   |
-| integration tests            |             |                   |
+| Item                      | Quality Score |
+|---------------------------|---------------|
+| creating thorough test cases |             |
+| integration tests            |             |
 
 # Documentation (Quality, Ease of Use)
 
