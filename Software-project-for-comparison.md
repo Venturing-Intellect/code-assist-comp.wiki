@@ -15,6 +15,7 @@ Our company recognizes the importance of timely and personalized customer engage
 
 **Code Architecture:**  
 - Use ports and adapters for the backend code
+- Code is covered by unit tests and integration tests
 
 **Out of scope currently:**  
 - Authentication and authorization  
