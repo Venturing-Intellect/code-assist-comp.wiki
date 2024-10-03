@@ -26,9 +26,9 @@ Our company recognizes the importance of timely and personalized customer engage
 
 ## Project Objectives
 
-### 1. Develop a Customer Feedback API
+### 1. Develop a Customer Feedback REST API
 **Description:**  
-Create a new backend API that enables customers to submit their feedback securely.
+Create a new backend REST API that enables customers to submit their feedback securely.
 
 **Features:**  
 - **Required:** User's email address.  
@@ -37,7 +37,7 @@ Create a new backend API that enables customers to submit their feedback securel
   - The feedback is stored in an SQL database in UTF-8 encoding.
 
 **Business Benefit:**  
-Ensures we collect valid contact information for follow-ups and maintain data integrity.
+Prepares backend for front end work with stable backend API that maintains data integrity.
 
 ---
 
