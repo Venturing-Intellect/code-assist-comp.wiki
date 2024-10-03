@@ -2,7 +2,10 @@
 
 This project is meant to be used for comparing different tools. It describes the high level task for developer.
 
-# Project Title: Collecting user's feedback
+# Common prompt
+I have a software development task, help me implement this. Provide directory structure and file contents. Use latest dependencies and best practices if not explicitly defined.
+
+# Collecting user's feedback
 
 ## Project Overview
 Our company recognizes the importance of timely and personalized customer engagement in building brand loyalty and trust. To elevate our customer service experience, we plan to develop a new customer feedback system.
