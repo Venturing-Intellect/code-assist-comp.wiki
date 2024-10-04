@@ -1,4 +1,4 @@
-Tested Continue.dev.
+Tested [Continue.dev](https://www.continue.dev/)
 
 TLDR version:
 Code generated is decent. Inline editing is a nice feature. Has also project wide context, but it's gimmicky. Developer has to provide context for chat - it's not automatically selecting it.
@@ -9,13 +9,13 @@ Improvements that I would like to see:
 * Automatic context selection based on my question.
 * Connect to live data for latest information.
 
-# Metadata
+## Metadata
 * IntelliJ plugin: 0.0.69
 * Model: claude-3-5-sonnet-20240620
 * Autocomplete model: codestral-latest (2024-09-29)
 * Scores up to 0-10 (10 means the output wows you, so not giving 10 easily)
 
-
+# Longer version
 
 # Code Editing (Quality, Ease of Use)
 
