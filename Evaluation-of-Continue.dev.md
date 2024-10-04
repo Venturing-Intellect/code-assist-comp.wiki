@@ -18,6 +18,8 @@ Improvements that I would like to see:
 
 # Longer version
 
+Goal what to implement this: https://github.com/Venturing-Intellect/code-assist-comp/wiki/Software-project-for-comparison is two steps, first Rest API, then Frontend.
+
 # Code Editing (Quality, Ease of Use)
 
 | Item                                           | Quality Score | Ease of Use Score |
