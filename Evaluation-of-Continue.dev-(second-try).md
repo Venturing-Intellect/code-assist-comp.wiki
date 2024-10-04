@@ -10,6 +10,7 @@ Improvements that I would like to see:
 * Connect to live data for latest information.
 
 ## Metadata
+* Finished code: https://github.com/Venturing-Intellect/java-continue-dev-2
 * IntelliJ plugin: 0.0.69
 * Model: claude-3-5-sonnet-20240620
 * Autocomplete model: codestral-latest (2024-09-29)
