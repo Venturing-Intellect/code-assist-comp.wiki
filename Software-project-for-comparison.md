@@ -54,4 +54,14 @@ Design a user-friendly frontend component using React.js.
 **Business Benefit:**  
 Enhances user experience, encouraging more customers to provide valuable feedback.
 
+---
+
+### 3. Add Name field for the feedback form
+**Description:**
+Add new field "name" for the feedback form.
+
+##Requirements:**
+- Add this to all layers, frontend, rest-api and database.
+- Don't forget to modify automated tests.
+
 
