@@ -14,10 +14,8 @@ Evaluation criterias
 
 | Item                                        | Quality Score |
 |---------------------------------------------|---------------|
-| backend (java, spring)                      |               |
-| frontend (react, typescript)                |               |
-| dependencies (java, maven; npm, typescript) |               |
-| docker                                      |               |
+| General code quality                        |               |
+| Dependency management                       |               |
 
 # Patterns (Quality)
 
@@ -34,8 +32,7 @@ Evaluation criterias
 
 # Documentation (Quality, Ease of Use)
 
-| Item                      | Quality Score | Ease of Use Score |
-|---------------------------|---------------|-------------------|
-| create readme for devs    |               |                   |
-| add comments to code      |               |                   |
-| create components diagram |               |                   |
+| Item                      | Quality Score |
+|---------------------------|---------------|
+| create readme for devs    |               |
+| create components diagram |               |
