@@ -3,7 +3,7 @@
 This project is meant to be used for comparing different tools. It describes the high level task for developer.
 
 # Common prompt
-I have a software development task, help me implement this. Provide directory structure and file contents. Use latest dependencies and best practices if not explicitly defined.
+I have a software development task, help me implement this. Provide directory structure and file contents. I want the files to be inside shell script that creates all those files for me. Use latest dependencies and best practices if not explicitly defined.
 
 # Collecting user's feedback
 
