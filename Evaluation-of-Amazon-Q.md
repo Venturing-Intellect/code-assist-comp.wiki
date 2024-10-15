@@ -1,42 +1,64 @@
 Evaluation criterias
 
-> Under development ⚠️ 
+## Metadata
+* Finished code: https://github.com/Venturing-Intellect/go-amazon-q
+* Model: preconfigured LLM via Amazon Bedrock
+* Scores up to 0-10 (10 means the output wows you, so not giving 10 easily)
 
 # Code Editing (Quality, Ease of Use)
 
 | Item                                           | Quality Score | Ease of Use Score |
 |------------------------------------------------|---------------|-------------------|
-| adding code into new files                     |               |                   |
-| making changes in multiple files.              |               |                   |
-| making changes to one file                     |               |                   |
-| debugging errors                               |               |                   |
+| adding code into new files                     |        8      |          8        |
+| making changes in multiple files.              |        7      |          5        |
+| making changes to one file                     |        8      |          10       |
+| debugging errors                               |        8      |          10       |
 
 From the starting i've asked Amazon Q to create me init_repo script, which initializes MVC Layered Architecture. He did the exact thing i wanted. After i've run this script, which initialized the folder structure for me.
-Even though i gave him the folder structure, he wrote everything into single file.
+Even though i gave him the folder structure, he wrote everything into single file, so i needed to specify, that he needs to write code in a way he created the folder structure.
+
+Additionally Amazon Q automatically detects your code within IDE and compares with the code in the Amazon Q Chat. The code can be copy-pasted or just diffed.
+
+Even though it can easily manage MVC Layered Architecture code and do everything by himself, we need to mention sometimes, that we have this kind of folder structure.
+
+Debugging errors is also easy, you need to give the prompt of errors, Amazon Q will detect and propose the changes, which works in 70% of times.
 
 # Technology (Quality)
 
 | Item                                        | Quality Score |
 |---------------------------------------------|---------------|
-| General code quality                        |               |
-| Dependency management                       |               |
+| General code quality                        |        7      |
+| Dependency management                       |        1      |
+
+AI gave me the frontend with react-scripts, which gives a lot of deprecated vulnerable packages. If we want secure solution, we need to write, that he needs to use Vite.
+General code quality is readable and maintainable, but the standards of one-character vars in Go makes the code less readable.
+For the frontend there's a lot of duplicated code with states, but more or less it's good.
 
 # Patterns (Quality)
 
-| Item                               | Quality Score |
-|------------------------------------|---------------|
-| hexagonal (aka ports and adapters) |               |
+| Item                                                             | Quality Score |
+|------------------------------------------------------------------|---------------|
+| hexagonal (aka ports and adapters)                               |               |
+| MVC Layered (aka middleware, controller, repository and service) |      9        |
+
+AI can easily understand how MVC Layered architecture works. He proposed me automatically the solution with interfaces (for the tests), constructors and the right behavior of MVC Layered architecture.
 
 # Testing (Quality, Ease of Use)
 
 | Item                      | Quality Score |
 |---------------------------|---------------|
-| creating thorough test cases |             |
-| integration tests            |             |
+| creating thorough test cases |      7       |
+| integration tests            |      7       |
+
+The test cases are written good and check the whole function logic. Unfortunately it couldn't write separately test cases and integration tests. The tests are readable and easy to manage, but the fact, that database connection needs to be up to run the tests is a bit bad.
+But the tests are covering the whole code.
 
 # Documentation (Quality, Ease of Use)
 
 | Item                      | Quality Score |
 |---------------------------|---------------|
-| create readme for devs    |               |
-| create components diagram |               |
+| create readme for devs    |       8       |
+| create components diagram |       -       |
+
+The documentation to devs was done by the information that the chat had. More or less it's quite good. Except the fact he added frontend launch via docker to readme, even though it's not possible at the moment.
+For component diagram created some ascii art with minimal practical value. It was very detailed.
