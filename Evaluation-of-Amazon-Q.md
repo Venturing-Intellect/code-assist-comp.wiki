@@ -10,9 +10,9 @@ Evaluation criterias
 | Item                                           | Quality Score | Ease of Use Score |
 |------------------------------------------------|---------------|-------------------|
 | adding code into new files                     |        8      |          8        |
-| making changes in multiple files.              |        7      |          5        |
+| making changes in multiple files.              |        7      |          6        |
 | making changes to one file                     |        8      |          10       |
-| debugging errors                               |        6      |          10       |
+| debugging errors                               |        6      |          5       |
 
 From the starting i've asked Amazon Q to create me init_repo script, which initializes MVC Layered Architecture. He did the exact thing i wanted. After i've run this script, which initialized the folder structure for me.
 Even though i gave him the folder structure, he wrote everything into single file, so i needed to specify, that he needs to write code in a way he created the folder structure.
