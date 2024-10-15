@@ -56,7 +56,7 @@ AI can easily understand how MVC Layered architecture works. He proposed me auto
 The test cases are written good and check the whole function logic. Unfortunately it couldn't write separately test cases and integration tests. The tests are readable and easy to manage, but the fact, that database connection needs to be up to run the tests is a bit bad.
 But the tests are covering the whole code.
 
-Additionally there we huge issues writing the test case for the service layer. Needed to separate the tasks.
+Additionally there we huge issues writing the test case for the service layer. Needed to separate the test cases with validation and submit feedback.
 
 # Documentation (Quality, Ease of Use)
 
