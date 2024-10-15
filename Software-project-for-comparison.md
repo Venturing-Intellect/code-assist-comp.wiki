@@ -17,7 +17,7 @@ Our company recognizes the importance of timely and personalized customer engage
 - PostgreSQL database running inside docker compose for development
 
 **Code Architecture:**  
-- Use ports and adapters for the backend code
+- Use ports and adapters for the backend code or MVC Layered
 - Code is covered by unit tests and integration tests
 
 **Out of scope:**  
