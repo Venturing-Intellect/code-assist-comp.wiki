@@ -12,7 +12,7 @@ Evaluation criterias
 | adding code into new files                     |        8      |          8        |
 | making changes in multiple files.              |        7      |          5        |
 | making changes to one file                     |        8      |          10       |
-| debugging errors                               |        8      |          10       |
+| debugging errors                               |        6      |          10       |
 
 From the starting i've asked Amazon Q to create me init_repo script, which initializes MVC Layered Architecture. He did the exact thing i wanted. After i've run this script, which initialized the folder structure for me.
 Even though i gave him the folder structure, he wrote everything into single file, so i needed to specify, that he needs to write code in a way he created the folder structure.
@@ -21,7 +21,10 @@ Additionally Amazon Q automatically detects your code within IDE and compares wi
 
 Even though it can easily manage MVC Layered Architecture code and do everything by himself, we need to mention sometimes, that we have this kind of folder structure.
 
-Debugging errors is also easy, you need to give the prompt of errors, Amazon Q will detect and propose the changes, which works in 70% of times.
+Even though the Amazon Q can easily manage the existing projects, he's not able to manage the existing projects from scratch. So if we have for example an application, which has dependencies in different folders, it will confuse up the AI and he will start making mistakes.
+But if you were writing the code within the same project via Amazon Q, then he can easily help you to change files in multiple directories.
+
+Debugging errors is also easy, you need to give the prompt of errors, Amazon Q will detect and propose the changes, which works in 70% of times. Amazon Q has problems with bug detection for the test cases.
 
 # Technology (Quality)
 
