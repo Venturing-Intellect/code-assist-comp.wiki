@@ -1,5 +1,7 @@
 Evaluation criterias
 
+> Under development ⚠️ 
+
 # Code Editing (Quality, Ease of Use)
 
 | Item                                           | Quality Score | Ease of Use Score |
@@ -9,6 +11,7 @@ Evaluation criterias
 | making changes to one file                     |               |                   |
 | debugging errors                               |               |                   |
 
+From the starting i've asked Amazon Q to create me init_repo script, which initializes MVC Layered Architecture. He did the exact thing i wanted. After i've run this script, which initialized the folder structure for me.
 
 # Technology (Quality)
 
