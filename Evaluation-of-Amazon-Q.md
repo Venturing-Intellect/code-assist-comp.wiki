@@ -33,6 +33,7 @@ Debugging errors is also easy, you need to give the prompt of errors, Amazon Q w
 AI gave me the frontend with react-scripts, which gives a lot of deprecated vulnerable packages. If we want secure solution, we need to write, that he needs to use Vite.
 General code quality is readable and maintainable, but the standards of one-character vars in Go makes the code less readable.
 For the frontend there's a lot of duplicated code with states, but more or less it's good.
+The error code was blue, but when i mentioned it, Amazon Q fixed it.
 
 Additionally postgres version in docker compose was outdated. Needed to update manually.
 
@@ -59,8 +60,9 @@ But the tests are covering the whole code.
 
 | Item                      | Quality Score |
 |---------------------------|---------------|
-| create readme for devs    |       8       |
+| create readme for devs    |       6       |
 | create components diagram |       -       |
 
-The documentation to devs was done by the information that the chat had. More or less it's quite good. Except the fact he added frontend launch via docker to readme, even though it's not possible at the moment.
+The documentation to devs was done by the information that the chat had. More or less it's quite good. Except the fact he added frontend launch via docker to readme, even though it's not possible at the moment. Additionally in readme there's missing point, that the migration needs to be done before launching the application.
+
 For component diagram created some ascii art with minimal practical value. It was very detailed.
