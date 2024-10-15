@@ -34,6 +34,8 @@ AI gave me the frontend with react-scripts, which gives a lot of deprecated vuln
 General code quality is readable and maintainable, but the standards of one-character vars in Go makes the code less readable.
 For the frontend there's a lot of duplicated code with states, but more or less it's good.
 
+Additionally postgres version in docker compose was outdated. Needed to update manually.
+
 # Patterns (Quality)
 
 | Item                                                             | Quality Score |
