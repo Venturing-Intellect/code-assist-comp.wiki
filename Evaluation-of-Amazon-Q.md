@@ -12,6 +12,7 @@ Evaluation criterias
 | debugging errors                               |               |                   |
 
 From the starting i've asked Amazon Q to create me init_repo script, which initializes MVC Layered Architecture. He did the exact thing i wanted. After i've run this script, which initialized the folder structure for me.
+Even though i gave him the folder structure, he wrote everything into single file.
 
 # Technology (Quality)
 
