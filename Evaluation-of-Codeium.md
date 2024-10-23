@@ -1,5 +1,7 @@
 Evaluation criterias for Codeium
 
+**Note** The Codeium free version was tested only. The paid version with Claude and GPT-4o LLM's can be way more efficient than free version.
+
 ## Metadata
 * Finished code: https://github.com/Venturing-Intellect/go-codeium
 * Model: CodeCompose, self-made from Meta's LLM model
