@@ -1,4 +1,4 @@
-> ⚠️ Under Development
+> ⚠️ For Tabnine the prompts are limited ⚠️ 
 
 Evaluation criterias
 
