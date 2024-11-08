@@ -1,6 +1,6 @@
 Evaluation criterias
 
-> Under development
+> ⚠️ Under development
 
 ## Metadata
 * Finished code: https://github.com/Venturing-Intellect/go-amazon-q
