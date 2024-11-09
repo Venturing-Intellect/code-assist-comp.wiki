@@ -12,15 +12,17 @@ Evaluation criterias
 | Item                                           | Quality Score | Ease of Use Score |
 |------------------------------------------------|---------------|-------------------|
 | adding code into new files                     |        7      |          8        |
-| making changes in multiple files.              |        7      |          6        |
+| making changes in multiple files.              |        6      |          6        |
 | making changes to one file                     |        8      |          8        |
-| debugging errors                               |        10     |          8        |
+| debugging errors                               |        7      |          6        |
 
 From the starting i've asked Tabnine to create me an RESTFUL API via MVC Layered Pattern.
 The AI was able to create me the exact pattern. Even though there were some mistakes with private and public functions, whenever i've gave him errors he was able to self-fix those mistakes. No human interaction was needed.
 Additionally when i've added that tests should cover the functionality and write also integration tests, the AI was able to determine that SQL Lite needs to be used for integration tests. Both tests were automatically covered for each package.
 
 One quite good feature that Tabnine has, that there's an "apply" button which automatically creates files in a necessary directories. Additionally it has autocompletion for prompting, which makes fastens the prompting.
+
+Additionally tabnine wasn't able to explore the codebase and even when i gave him all the code i had, he wasn't able to add name parameter in frontend form and backend API.
 
 # Technology (Quality)
 
@@ -55,8 +57,8 @@ The tests were automatically created with little issues which he was able to fix
 
 | Item                      | Quality Score |
 |---------------------------|---------------|
-| create readme for devs    |       -       |
-| create components diagram |       -       |
+| create readme for devs    |       6       |
+| create components diagram |       3       |
 
-Tabnine has limited amount of prompts for all models and unfortunately we weren't able to finish up the competition.
-But overall the Tabnine is easier to use than Amazon Q, it self-fixes his code without any issues, but if when you're using free version, the amount of prompts are limited.
+Tabnine created more or less good readme for development, component diagram had Express API instead of Go API.
+But the development readme was a bit insufficient and human interaction was needed to fix it.
