@@ -11,7 +11,7 @@ Evaluation criterias
 |------------------------------------------------|---------------|-------------------|
 | adding code into new files                     |        8      |          8        |
 | making changes in multiple files.              |        7      |          6        |
-| making changes to one file                     |        8      |          10       |
+| making changes to one file                     |        8      |          7       |
 | debugging errors                               |        6      |          5       |
 
 From the starting i've asked Amazon Q to create me init_repo script, which initializes MVC Layered Architecture. He did the exact thing i wanted. After i've run this script, which initialized the folder structure for me.
@@ -45,7 +45,7 @@ Additionally postgres version in docker compose was outdated. Needed to update m
 | Item                                                             | Quality Score |
 |------------------------------------------------------------------|---------------|
 | hexagonal (aka ports and adapters)                               |               |
-| MVC Layered (aka middleware, controller, repository and service) |      9        |
+| MVC Layered (aka middleware, controller, repository and service) |      8        |
 
 AI can easily understand how MVC Layered architecture works. He proposed me automatically the solution with interfaces (for the tests), constructors and the right behavior of MVC Layered architecture.
 
