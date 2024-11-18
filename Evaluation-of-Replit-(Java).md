@@ -1,8 +1,13 @@
 # Evaluation
 Used Replit early access AI Agent (2024 Nov 17)
 
-* Couldn't connect the REPL into github. Later, when I started new REPL from "github import", then github connection worked nicely. A small glitch.
-
+Replit is a different animal from the rest -  bold and self-sufficient. Powerful features:
+* Improve Prompt - a single button for polishing your spec/requirements. Worked wonderfully.
+* Feature Suggestions - after the inital prompt replit suggested four highly relevant additional features (see screenshot). We declined to keep our evaluation fair and comparable with the other assistants.
+* Observability - it was generally easy to follow the agent's work - we could see on screen what is being worked on, the steps taken, code created, screenshots taken and commands executed. Interactive and visual overview.
+* GIT commits are automatic and at relevant milestones. Very useful - see screenshot.
+* Couldn't connect the REPL to our external Github. Later, when I started new REPL from "github import", then github connection worked nicely. A small glitch.
+* Deployement automation - ambitious and welcome. Unfortunately it ran into execution issues and we were forced to stop due to replit agent usage time limits. See screenshots.
 
 # Code Editing (Quality, Ease of Use)
 
