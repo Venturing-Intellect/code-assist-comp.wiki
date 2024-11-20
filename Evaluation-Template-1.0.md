@@ -1,5 +1,14 @@
 Evaluation criterias
 
+Average score formula:
+* 4 code editing score (Sub scores are averaged quality and ease of use)
+* 2 Technology
+* 1 Pattern
+* 2 Testing
+* 2 Documentation 
+
+Sum all scores and divide by number of scores (11)
+
 # Code Editing (Quality, Ease of Use)
 
 | Item                                           | Quality Score | Ease of Use Score |
