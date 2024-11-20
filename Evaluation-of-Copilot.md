@@ -1,5 +1,7 @@
 Evaluation criterias
 
+Average score: 5.0
+
 # Code Editing (Quality, Ease of Use)
 
 | Item                                           | Quality Score | Ease of Use Score |
