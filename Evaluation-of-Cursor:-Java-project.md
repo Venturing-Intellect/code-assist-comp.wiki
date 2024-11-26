@@ -1,8 +1,11 @@
-Average score: 6.9
-
 Tested [https://www.cursor.com/](https://www.cursor.com/).
 
-TLDR: The best AI editor so far. Is well integrated into IDE with convenience functionalities. Can use different language models, with Claude 3.5 as default. Very powerful context capabilities. Downside for me personally is that it's based on VSCode IDE, which I'm not familiar with. There's definitely room for improvement in the future, but this one outshines other AI coding assistants.
+* Overall score: 7.45* (or 8.45)
+  * AI coding score: 6.9
+  * Integrating with human workflow: 8* (or 10)
+
+TLDR: The best AI editor so far. Is well integrated into IDE with convenience functionalities. Can use different language models, with Claude 3.5 as default. Very powerful context capabilities. There's definitely room for improvement in the future, but this one outshines other AI coding assistants.
+* Downside for me personally is that it's based on VSCode IDE, which I'm not familiar with. For VS Code developers the integration is spot on and would get maximum points.
 
 ## Metadata
 Code: https://github.com/Venturing-Intellect/java-cursor
