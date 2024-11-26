@@ -1,6 +1,8 @@
 Evaluation criterias
 
-Average score: 5.0
+* Overall score: 7.5
+  * AI coding score: 5.0
+  * Integration with human workflow: 10
 
 # Code Editing (Quality, Ease of Use)
 
