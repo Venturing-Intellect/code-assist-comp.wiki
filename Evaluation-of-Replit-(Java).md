@@ -1,7 +1,9 @@
 # Evaluation
 Used Replit early access AI Agent (2024 Nov 17)
 
-Average score: 7.0
+* Overall score: 4
+  * AI coding score: 7.0
+  * Integration with human workflow: 1
 
 Replit is a different animal from the rest -  bold and self-sufficient. Powerful features:
 * Improve Prompt - a single button for polishing your spec/requirements. Worked wonderfully.
