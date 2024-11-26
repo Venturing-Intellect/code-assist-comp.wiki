@@ -3,6 +3,11 @@ Tested [Continue.dev](https://www.continue.dev/)
 TLDR version:
 Code generated is decent. Inline editing is a nice feature. Has also project wide context, but it's gimmicky. Developer has to provide context for chat - it's not automatically selecting it.
 
+Scores
+* Overall score: 6.7
+  * AI coding score: 5.5
+  * Integration with human workflow: 8
+
 Improvements that I would like to see:
 * Adding new files automatically
 * Making multiple file changes also with a diff.
