@@ -1,8 +1,8 @@
 # Evaluation
 
 To calculate total score, sum the two high level scores and take their average.
-1. Integration with human workflow
-2. AI coding score
+1. AI coding score
+2. Integration with human workflow
 
 ## Integration with human workflow
 This evaluates the ease of integrating the given AI tool to human developer typical workflow. By typical we mean using developer machine with the tools developer is used to. As every developer is different, then this is quite subjective score. So higher scores are for more flexible integrations.
