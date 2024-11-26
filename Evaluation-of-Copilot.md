@@ -4,6 +4,9 @@ Evaluation criterias
   * AI coding score: 5.0
   * Integration with human workflow: 10
 
+TLDR: 
+Probably the most famous AI coding assistant. It is integrated into IDE seamlessly. It's the strength, but could be a minus too. As it's not so configurable as other tools. There is also no way to select which model is used. Generated code quality reflects this, as better models are not available. It is productivity boost for sure, with logs of room to improve.
+
 # Code Editing (Quality, Ease of Use)
 
 | Item                                           | Quality Score | Ease of Use Score |
