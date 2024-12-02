@@ -5,6 +5,8 @@ Used Replit early access AI Agent (2024 Nov 17)
   * AI coding score: 7.0
   * Integration with human workflow: 1
 
+Code: https://github.com/Venturing-Intellect/java-replit
+
 Replit is a different animal from the rest -  bold and self-sufficient. Powerful features:
 * Improve Prompt - a single button for polishing your spec/requirements. Worked wonderfully.
 * Feature Suggestions - after the inital prompt replit suggested four highly relevant additional features (see screenshot). We declined to keep our evaluation fair and comparable with the other assistants.
