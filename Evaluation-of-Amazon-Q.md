@@ -1,3 +1,7 @@
+Scores
+  * AI: 5.6
+
+
 Evaluation criterias
 
 ## Metadata
