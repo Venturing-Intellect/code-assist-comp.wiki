@@ -1,5 +1,7 @@
 Scores
-  * AI: 5.6
+* Overall score: 6.3
+  * AI coding score: 5.6
+  * Integration with human workflow: 7
 
 
 Evaluation criterias
