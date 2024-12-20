@@ -1,3 +1,8 @@
+Scores
+* Overall score: 3.9
+  * AI coding score: 4.9
+  * Integration with human workflow: 3
+
 Evaluation criterias for Codeium
 
 **Note** The Codeium free version was tested only. The paid version with Claude and GPT-4o LLM's can be way more efficient than free version.
