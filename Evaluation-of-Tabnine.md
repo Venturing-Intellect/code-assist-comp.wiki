@@ -1,3 +1,9 @@
+Scores
+* Overall score: 6.5
+  * AI coding score: 6.0
+  * Integration with human workflow: 7.0
+
+
 > ⚠️ For Tabnine the prompts are limited ⚠️ 
 
 Evaluation criterias
